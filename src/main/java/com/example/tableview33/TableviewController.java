@@ -14,6 +14,7 @@ import java.io.*;
 import java.util.ArrayList;
 import java.util.Optional;
 
+// Controller...
 public class TableviewController {
     // ADRESSER NYT
     @FXML

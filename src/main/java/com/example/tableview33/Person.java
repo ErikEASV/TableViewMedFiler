@@ -4,6 +4,7 @@ import java.io.Serializable;
 import java.util.ArrayList;
 import java.util.List;
 
+// Person...
 public class Person implements Serializable {
     private int id;
     private String navn;

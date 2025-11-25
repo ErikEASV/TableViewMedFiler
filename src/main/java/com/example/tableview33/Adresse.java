@@ -2,7 +2,7 @@ package com.example.tableview33;
 
 import java.io.Serializable;
 
-// ADRESSER NYT
+// ADRESSER NYT...
 public class Adresse implements Serializable {
     private String vej;
     private String nr;

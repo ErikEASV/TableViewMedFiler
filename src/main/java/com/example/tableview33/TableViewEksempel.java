@@ -1,5 +1,12 @@
 package com.example.tableview33;
 
+/*
+App med to modelklasser (Person med 0 til mange adresser).
+Javafx GUI med to tableviews/listviews og tilhørende events for at oprette og redigere.
+Brug af serializable til at indlæse og gemme objekter.
+EK nov 2025
+ */
+
 import javafx.application.Application;
 import javafx.fxml.FXMLLoader;
 import javafx.scene.Scene;
